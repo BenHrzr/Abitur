@@ -5,3 +5,12 @@ Das Entwurfsdiagramm stellt den konzeptionellen Aufbau eines Programms dar. Dabe
 ## Aufbau
 
 ![Entwurfs-Diagramm](./Zeichnungen/EntwurfsDiagramm.excalidraw.svg)
+
+## Enthält
+
+- Klasen
+- Attribute
+- Methoden
+- Beziehungen zwischen Klassen
+- Kardinalitäten/Mulitplizitäten
+- Vererbungen
