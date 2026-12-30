@@ -15,3 +15,4 @@
 
 - [ ] OOP reviewen
 - [ ] Binary-Tree
+- [ ] GOODNOTES INFORMATIK-KLAUSR DURCHGEHEN
