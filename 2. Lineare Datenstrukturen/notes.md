@@ -4,13 +4,13 @@
 
 ```
 
-- [ ] Eindimensionale und zwei dimensionale arrays
-- [ ] Node
-- [ ] Stack
-- [ ] Queue
-- [ ] List
-- [ ] Operationen auf Datenstrukturen
-- [ ] Durchlaufen etc
+- [x] Eindimensionale und zwei dimensionale arrays
+- [x] Node
+- [x] Stack
+- [x] Queue
+- [x] List
+- [x] Operationen auf Datenstrukturen
+- [x] Durchlaufen etc
 - [ ] vergleichsübersicht
 - [ ] abgleichen mit codeberg backup von 10. klässler
-- [ ] DIAGRAMME!
+- [x] DIAGRAMME!
