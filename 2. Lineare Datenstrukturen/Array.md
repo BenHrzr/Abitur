@@ -2,7 +2,7 @@
 
 Ein Array speichert eine feste Anzahl von Elementen desselben Datentyps. Jedes Element hat einen Index, über den direkt auf den Inhalt zugegriffen werden kann. Der erste Index ist `0`, der letzte `length - 1`.
 
-Im NRW-Abitur sind ein- und zweidimensionale Arrays relevant. Ein Array ist keine generische NRW-Datenstrukturklasse und hat keine internen Node-Verknüpfungen.
+Ein Array ist keine generische NRW-Datenstrukturklasse und hat keine internen Node-Verknüpfungen.
 
 ## Schematische Darstellung
 
@@ -49,8 +49,6 @@ public Beispiel(int[] pFeld, int[][] pTabelle) {
 }
 ```
 
-Hierbei werden keine Kopien erstellt. Eine Veränderung am Inhalt ist auch über die ursprüngliche Referenz sichtbar.
-
 ### 4. Initialisierung mit vorgegebenen Werten
 
 ```java
@@ -61,17 +59,17 @@ int[][] tabelle = {
 };
 ```
 
-| Datentyp | Standardwert bei `new` |
-| --- | --- |
-| `int` | `0` |
-| `double` | `0.0` |
-| `boolean` | `false` |
-| Referenztyp (z. B. String) | `null` |
+| Datentyp                   | Standardwert bei `new` |
+| -------------------------- | ---------------------- |
+| `int`                      | `0`                    |
+| `double`                   | `0.0`                  |
+| `boolean`                  | `false`                |
+| Referenztyp (z. B. String) | `null`                 |
 
 ## Operationen
 
 ```java
-int anzahl = feld.length; // Attribut, keine Methode
+int anzahl = feld.length; // Länge des Feldes
 ```
 
 ```java
@@ -85,7 +83,7 @@ int spaltenDerErstenZeile = tabelle[0].length; // nur falls mindestens eine Zeil
 int wert = tabelle[1][2]; // Zeile 1, Spalte 2
 ```
 
-Ein Array hat keine Methoden wie `append()`, `push()` oder `remove()`. Die Länge eines bereits erzeugten Arrays kann nicht verändert werden.
+<ins> Die Länge eines Arrays ist NICHT dynamisch. Sie kann nur beim erstellen verändert werden. <ins>
 
 ## Weitere Methoden
 
@@ -97,18 +95,6 @@ For-Schleife:
 public void durchlaufen(int[] pFeld) {
     for (int i = 0; i < pFeld.length; i++) {
         System.out.println(pFeld[i]);
-    }
-}
-```
-
-While-Schleife:
-
-```java
-public void durchlaufen(int[] pFeld) {
-    int i = 0;
-    while (i < pFeld.length) {
-        System.out.println(pFeld[i]);
-        i++;
     }
 }
 ```
@@ -161,11 +147,3 @@ public int[] vergroessern(int[] pFeld) {
     return neu;
 }
 ```
-
-## Typische Abiturfehler
-
-- `i < feld.length` statt `i <= feld.length`.
-- `length` ohne Klammern (anders als `String.length()`).
-- `tabelle[i].length` für die innere Schleife verwenden.
-- Bei Objekten kann ein Array-Eintrag noch `null` sein. `new String[4]` erstellt vier Referenzplätze, aber keine vier String-Objekte.
-- `feld = pFeld` kopiert nicht die Inhalte, sondern die Referenz.
