@@ -43,18 +43,52 @@ Hierbei wird kein neuer Stapel erstellt, sondern auf ein bereits existierenden z
 
 ## Methoden
 
-```markdown
+```java
 stapel.isEmpty();
 ```
 
-```markdown
+```java
 stapel.push(<T>);
 ```
 
-```markdown
+```java
 stapel.pop();
 ```
 
-```markdown
+```java
 stapel.top();
+```
+
+## Weitere Methoden
+
+#### Durchlaufen des Stapels _mit_ Löschen der Elemente.
+
+While-Schleife:
+
+```java
+while (!stapel.isEmpty()) {
+  return stapel.top();
+  stapel.pop();
+}
+```
+
+Eine While-Schleife ist deutlich simpler, als eine For-Schleife.
+
+#### Durchlaufen des Stapels _ohne_ dauerhafte Verändrung des Stacks.
+
+```java
+Stack<ContentType> hilfsStapel = new Stack<>(); // erstellt einen zweiten Stack.
+
+// Verschiebt die Elemente des Stapels auf den Hilfsstapel und gibt sie dabei aus.
+while (!stapel.isEmpty()) {
+    return stapel.top();
+    hilfsStapel.push(stapel.top());
+    stapel.pop();
+}
+
+//Der Hilfsstapel hat alle Elemente, aber in der falschen Reihenfolge. Daher werden sie wieder zurück übergeben.
+while (!hilfsStapel.isEmpty()) {
+    stapel.push(hilfsStapel.top());
+    hilfsStapel.pop();
+}
 ```
