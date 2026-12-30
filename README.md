@@ -10,3 +10,8 @@
 | [Algorithmen](./Algorithmen/)                                                          |
 | [Datenbanken](./Datenbanken/)                                                          |
 | [Automaten und formale Sprachen](<./Automaten und formale Sprachen/>)                  |
+
+## To-Do
+
+- [ ] OOP reviewen
+- [ ] Binary-Tree
