@@ -1,0 +1,3 @@
+# Entwurfsdiagramm
+
+Das Entwurfsdiagramm stellt den konzeptionellen Aufbau eines Programms dar. Dabei spielt die Programmiersprache <ins>keine<ins> Rolle. Es ist eine Form des UML-Klassendiagramm.
